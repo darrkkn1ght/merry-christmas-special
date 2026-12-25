@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fff8f0;
+  --berry: #e63950;
+  --pine: #1b5e43;
+  --gold: #ffb703;
+  --ink: #24191e;
+  --muted: #6e5c64;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cream);
+  color: var(--ink);
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+.font-playful {
+  font-family: var(--font-playful), cursive, sans-serif;
+}
+
+.font-hand {
+  font-family: var(--font-hand), cursive, sans-serif;
+}
